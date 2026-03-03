@@ -1,0 +1,3 @@
+APP_NAME = "MyApp"
+DEBUF = False
+MAX_RETRIES = 3
