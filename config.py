@@ -1,3 +1,4 @@
 APP_NAME = "MyApp"
-DEBUF = False
+DEBUF = True
 MAX_RETRIES = 3
+LOG_LEVEL = "INFO"
